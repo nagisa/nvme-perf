@@ -1,0 +1,10 @@
+[package]
+name = "nvme-perf"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ctrlc = "3.4.7"
+histogram = "0.11.3"
+perf-event-open = "0.4.2"
+rustix = { version = "1.0.8", features = ["event"] }
